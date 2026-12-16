@@ -15,7 +15,7 @@ public class DbCon2 {
 	private static String databaseUrl = "jdbc:mysql://localhost:3306/";
 	private static String datbaseName = "employe_db";
 	private static String databaseUsername = "root";
-	private static String databsaePassword = "Bappa@";
+	private static String databsaePassword = "Bappa_1234";
 
 	private static Connection connection = null;
 	private static Statement statement = null;
